@@ -6,7 +6,7 @@
 ## 2. Requirements Definition
 ### 1st iteration 
 
-## 3. System Architecture 
+## 3. Architecture Design
 ### 1st iteration 
 
 ## 4. Detailed Design
